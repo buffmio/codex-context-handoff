@@ -1,0 +1,35 @@
+{
+  "name": "codex-context-handoff",
+  "version": "0.1.0",
+  "description": "Preserve and restore development progress, verified results, and Git workspace context seamlessly across OpenAI Codex sessions.",
+  "homepage": "https://github.com/buffmio/codex-context-handoff",
+  "repository": "https://github.com/buffmio/codex-context-handoff",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "context-handoff",
+    "session-continuity",
+    "compaction",
+    "hooks",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Codex Context Handoff",
+    "shortDescription": "在切换新会话或清空上下文时，完整保存并自动恢复当前开发进度与工作区状态",
+    "longDescription": "面向长周期开发任务，在上下文趋于饱和或跨会话接续工作时，自动记录当前 Git 工作区状态、已验证进展、未提交修改及下一步计划，支持同分支新会话或 /clear 后自动载入，不在业务代码仓库内生成任何临时文件。",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "把当前进度无损打包交接到新会话",
+      "检查当前工作区是否有待恢复的交接包"
+    ],
+    "brandColor": "#007AFF",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

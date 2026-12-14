@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Apple macOS Silver-Porcelain Squircle Backdrop -->
+    <linearGradient id="bgPorcelain" x1="256" y1="16" x2="256" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#DFE6F0"/>
+    </linearGradient>
+
+    <linearGradient id="squircleBorder" x1="256" y1="16" x2="256" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DAE2EC"/>
+      <stop offset="100%" stop-color="#B8C4D4"/>
+    </linearGradient>
+
+    <!-- Rear-left satin pearl paper card -->
+    <linearGradient id="rearSheet" x1="184" y1="86" x2="184" y2="354" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F7FB"/>
+      <stop offset="100%" stop-color="#E7EDF5"/>
+    </linearGradient>
+
+    <!-- Front-right pure satin white paper card -->
+    <linearGradient id="frontSheet" x1="330" y1="156" x2="330" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F9FC"/>
+    </linearGradient>
+
+    <!-- Tactile 3D Apple System Blue (#007AFF) S-Bridge Capsule -->
+    <linearGradient id="appleBlueRibbon" x1="140" y1="226" x2="372" y2="274" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E8BFF"/>
+      <stop offset="48%" stop-color="#3DA0FF"/>
+      <stop offset="100%" stop-color="#007AFF"/>
+    </linearGradient>
+
+    <filter id="rearCardShadow" x="56" y="68" width="256" height="330" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#64748B" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="frontCardShadow" x="196" y="138" width="268" height="340" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="-4" dy="14" stdDeviation="16" flood-color="#475569" flood-opacity="0.22"/>
+    </filter>
+
+    <filter id="bluePillShadow" x="118" y="196" width="280" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0055CC" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- macOS App Squircle -->
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="url(#bgPorcelain)"/>
+  <rect x="17" y="17" width="478" height="478" rx="109" stroke="url(#squircleBorder)" stroke-width="2"/>
+
+  <!-- Upright Rear-Left Satin Paper Sheet -->
+  <g filter="url(#rearCardShadow)">
+    <rect x="86" y="86" width="196" height="268" rx="28" fill="url(#rearSheet)"/>
+    <rect x="87" y="87" width="194" height="266" rx="27" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2"/>
+    <!-- Debossed silver pill grooves -->
+    <rect x="118" y="132" width="132" height="14" rx="7" fill="#CFD8E3"/>
+    <rect x="118" y="164" width="92" height="14" rx="7" fill="#CFD8E3"/>
+  </g>
+
+  <!-- Upright Front-Right Pure Satin White Paper Sheet -->
+  <g filter="url(#frontCardShadow)">
+    <rect x="230" y="156" width="198" height="272" rx="28" fill="url(#frontSheet)"/>
+    <rect x="231" y="157" width="196" height="270" rx="27" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Lower debossed groove -->
+    <rect x="264" y="346" width="130" height="14" rx="7" fill="#D5DEE8"/>
+  </g>
+
+  <!-- Tactile 3D Apple System Blue S-Bridge Content Capsule -->
+  <g filter="url(#bluePillShadow)">
+    <path d="M164 272C210 272 224 270 256 252C288 234 302 232 348 232" stroke="url(#appleBlueRibbon)" stroke-width="50" stroke-linecap="round"/>
+    <path d="M164 256C210 256 224 254 256 236C288 218 302 216 348 216" stroke="#7CC0FF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
